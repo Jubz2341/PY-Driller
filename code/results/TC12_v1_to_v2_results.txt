@@ -1,0 +1,71 @@
+RESULTS FOR: TC12_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [12]
+[7] -> [11]
+[8] -> [14]
+[9] -> [15]
+[10] -> [16]
+[11] -> [13]
+[12] -> [18]
+[13] -> [19]
+[14] -> [24]
+[15] -> [17]
+[16] -> [28]
+[17] -> [29]
+[18] -> [30]
+[19] -> [31]
+[20] -> [32]
+[21] -> [33]
+[22] -> [26]
+[23] -> [35]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 7
+  New 8
+  New 9
+  New 10
+  New 11
+  New 21
+  New 22
+  New 23
+  New 24
+  New 26
+  New 28
+  New 35
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: None
+  New Line: 7
+  Bug Fix Score: 0.165
+  Semantics:
+    - is_error_handling: 0.550
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 7
+  Introduced In: TC12_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 7
+
+=== SUMMARY ===
+Total bug fixes: 1
+Total bug introductions: 1

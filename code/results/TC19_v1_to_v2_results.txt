@@ -1,0 +1,49 @@
+RESULTS FOR: TC19_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [7]
+[6] -> [8]
+[7] -> [6]
+[8] -> [10]
+[9] -> [18]
+[10] -> [19]
+[11] -> [20]
+[12] -> [21]
+[13] -> [22]
+[14] -> [23]
+[15] -> [17]
+[16] -> [11]
+[17] -> [12]
+[18] -> [13]
+[19] -> [14]
+[20] -> [15]
+[21] -> [16]
+[22] -> [24]
+[23] -> [25]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 6
+  New 10
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+No bug fixes detected
+
+=== BUG INTRODUCTIONS ===
+No bug introductions detected
+
+=== SUMMARY ===
+Total bug fixes: 0
+Total bug introductions: 0

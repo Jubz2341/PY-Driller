@@ -1,0 +1,115 @@
+RESULTS FOR: TC11_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [7]
+[8] -> [8]
+[9] -> [10]
+[10] -> [12]
+[11] -> [15]
+[12] -> [16]
+[13] -> [17]
+[14] -> [18]
+[15] -> [19]
+[16] -> [20]
+[17] -> [21]
+[18] -> [22]
+[19] -> [24]
+[20] -> [27]
+[21] -> [28]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 10
+  New 12
+  New 14
+  New 15
+  New 24
+  New 26
+  New 27
+  New 30
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: 4
+  New Line: 4
+  Bug Fix Score: 0.264
+  Semantics:
+    - is_error_handling: 0.400
+
+FIX #2:
+  Old Line: None
+  New Line: 26
+  Bug Fix Score: 0.233
+  Semantics:
+    - is_defensive: 0.450
+    - is_error_handling: 0.550
+
+FIX #3:
+  Old Line: None
+  New Line: 14
+  Bug Fix Score: 0.210
+  Semantics:
+    - is_defensive: 0.400
+    - is_error_handling: 0.500
+
+FIX #4:
+  Old Line: None
+  New Line: 24
+  Bug Fix Score: 0.165
+  Semantics:
+    - is_error_handling: 0.550
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 4
+  Introduced In: TC11_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: 4
+    - New Line: 4
+
+INTRODUCTION #2:
+  Buggy Line: 26
+  Introduced In: TC11_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 26
+
+INTRODUCTION #3:
+  Buggy Line: 14
+  Introduced In: TC11_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 14
+
+INTRODUCTION #4:
+  Buggy Line: 24
+  Introduced In: TC11_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 24
+
+=== SUMMARY ===
+Total bug fixes: 4
+Total bug introductions: 4

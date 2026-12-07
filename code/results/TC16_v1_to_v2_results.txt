@@ -1,0 +1,44 @@
+RESULTS FOR: TC16_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [9]
+[8] -> [8]
+[9] -> [18]
+[10] -> [10]
+[11] -> [11]
+[12] -> [12]
+[13] -> [13]
+[14] -> [14]
+[15] -> [15]
+[16] -> [16]
+[17] -> [19]
+[18] -> [20]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 8
+  New 18
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+No bug fixes detected
+
+=== BUG INTRODUCTIONS ===
+No bug introductions detected
+
+=== SUMMARY ===
+Total bug fixes: 0
+Total bug introductions: 0

@@ -1,0 +1,77 @@
+RESULTS FOR: TC15_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [15]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [7]
+[8] -> [8]
+[9] -> [9]
+[10] -> [10]
+[11] -> [11]
+[12] -> [12]
+[13] -> [13]
+[14] -> [14]
+[15] -> [16]
+[16] -> [17]
+[17] -> [18]
+[18] -> [19]
+[19] -> [20]
+[20] -> [21]
+[21] -> [22]
+[22] -> [23]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 4
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: 4
+  New Line: 4
+  Bug Fix Score: 0.216
+  Semantics:
+    - is_validation: 0.400
+
+FIX #2:
+  Old Line: None
+  New Line: 16
+  Bug Fix Score: 0.200
+  Semantics:
+    - is_validation: 0.400
+    - is_null_check: 0.400
+    - is_logic_fix: 0.400
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 4
+  Introduced In: TC15_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: 4
+    - New Line: 4
+
+INTRODUCTION #2:
+  Buggy Line: 16
+  Introduced In: TC15_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 16
+
+=== SUMMARY ===
+Total bug fixes: 2
+Total bug introductions: 2

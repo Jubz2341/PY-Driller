@@ -1,0 +1,80 @@
+RESULTS FOR: TC14_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [15]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [7]
+[8] -> [8]
+[9] -> [9]
+[10] -> [12]
+[11] -> [18]
+[12] -> [19]
+[13] -> [22]
+[14] -> [23]
+[15] -> [24]
+[16] -> [25]
+[17] -> [26]
+[18] -> [27]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 4
+  New 11
+  New 12
+  New 14
+  New 15
+  New 17
+  New 18
+  New 21
+  New 22
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: None
+  New Line: 15
+  Bug Fix Score: 0.233
+  Semantics:
+    - is_defensive: 0.450
+    - is_error_handling: 0.550
+
+FIX #2:
+  Old Line: 8
+  New Line: 8
+  Bug Fix Score: 0.198
+  Semantics:
+    - is_error_handling: 0.550
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 15
+  Introduced In: TC14_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 15
+
+INTRODUCTION #2:
+  Buggy Line: 8
+  Introduced In: TC14_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: 8
+    - New Line: 8
+
+=== SUMMARY ===
+Total bug fixes: 2
+Total bug introductions: 2

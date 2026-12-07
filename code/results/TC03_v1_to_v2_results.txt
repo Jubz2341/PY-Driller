@@ -1,0 +1,69 @@
+RESULTS FOR: TC03_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [8]
+[8] -> [9]
+[9] -> [10]
+[10] -> [11]
+[11] -> [19]
+[12] -> [13]
+[13] -> [23]
+[14] -> [24]
+[15] -> [25]
+[16] -> [22]
+[17] -> [18]
+[18] -> [15]
+[19] -> [16]
+[20] -> [17]
+[21] -> [27]
+[22] -> [28]
+[23] -> [29]
+[24] -> [31]
+[25] -> [32]
+[26] -> [26]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 8
+  New 13
+  New 15
+  New 21
+  New 22
+  New 31
+  New 34
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: 4
+  New Line: 4
+  Bug Fix Score: 0.204
+  Semantics:
+    - is_validation: 0.350
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 4
+  Introduced In: TC03_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: 4
+    - New Line: 4
+
+=== SUMMARY ===
+Total bug fixes: 1
+Total bug introductions: 1

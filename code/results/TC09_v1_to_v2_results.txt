@@ -1,0 +1,55 @@
+RESULTS FOR: TC09_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [7]
+[8] -> [8]
+[9] -> [9]
+[10] -> [10]
+[11] -> [15]
+[12] -> [16]
+[13] -> [17]
+[14] -> [18]
+[15] -> [19]
+[16] -> [20]
+[17] -> [21]
+[18] -> [22]
+[19] -> [23]
+[20] -> [24]
+[21] -> [25]
+[22] -> [26]
+[23] -> [27]
+[24] -> [28]
+[25] -> [29]
+[26] -> [30]
+[27] -> [31]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 12
+  New 13
+  New 14
+  New 15
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+No bug fixes detected
+
+=== BUG INTRODUCTIONS ===
+No bug introductions detected
+
+=== SUMMARY ===
+Total bug fixes: 0
+Total bug introductions: 0

@@ -1,0 +1,111 @@
+RESULTS FOR: TC21_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [6]
+[7] -> [7]
+[8] -> [11]
+[9] -> [12]
+[10] -> [13]
+[11] -> [14]
+[12] -> [15]
+[13] -> [16]
+[14] -> [17]
+[15] -> [18]
+[16] -> [20]
+[17] -> [24]
+[18] -> [23]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 9
+  New 10
+  New 11
+  New 20
+  New 22
+  New 23
+  New 26
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: None
+  New Line: 22
+  Bug Fix Score: 0.233
+  Semantics:
+    - is_defensive: 0.450
+    - is_error_handling: 0.550
+
+FIX #2:
+  Old Line: 4
+  New Line: 4
+  Bug Fix Score: 0.216
+  Semantics:
+    - is_validation: 0.400
+
+FIX #3:
+  Old Line: None
+  New Line: 9
+  Bug Fix Score: 0.210
+  Semantics:
+    - is_defensive: 0.400
+    - is_error_handling: 0.500
+
+FIX #4:
+  Old Line: None
+  New Line: 20
+  Bug Fix Score: 0.165
+  Semantics:
+    - is_error_handling: 0.550
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 22
+  Introduced In: TC21_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 22
+
+INTRODUCTION #2:
+  Buggy Line: 4
+  Introduced In: TC21_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: 4
+    - New Line: 4
+
+INTRODUCTION #3:
+  Buggy Line: 9
+  Introduced In: TC21_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 9
+
+INTRODUCTION #4:
+  Buggy Line: 20
+  Introduced In: TC21_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: None
+    - New Line: 20
+
+=== SUMMARY ===
+Total bug fixes: 4
+Total bug introductions: 4

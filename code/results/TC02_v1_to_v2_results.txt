@@ -1,0 +1,66 @@
+RESULTS FOR: TC02_v1_to_v2
+==================================================
+
+LHDIFF MAPPINGS:
+--------------------
+[0] -> [0]
+[1] -> [1]
+[2] -> [2]
+[3] -> [3]
+[4] -> [4]
+[5] -> [5]
+[6] -> [8]
+[7] -> [9]
+[8] -> [7]
+[9] -> [10]
+[10] -> [22]
+[11] -> [15]
+[12] -> [16]
+[13] -> [17]
+[14] -> [13]
+[15] -> [19]
+[16] -> [20]
+[17] -> [21]
+[18] -> [18]
+[19] -> [23]
+[20] -> [24]
+[21] -> [25]
+[22] -> [26]
+[23] -> [27]
+[24] -> [28]
+[25] -> [29]
+
+
+Removed lines:
+  None
+
+Inserted lines:
+  New 7
+  New 12
+  New 13
+  New 15
+
+BUG IDENTIFIER RESULTS:
+-------------------------
+=== BUG FIXES ===
+FIX #1:
+  Old Line: 4
+  New Line: 4
+  Bug Fix Score: 0.324
+  Semantics:
+    - is_validation: 0.350
+    - is_null_check: 0.400
+
+=== BUG INTRODUCTIONS ===
+INTRODUCTION #1:
+  Buggy Line: 4
+  Introduced In: TC02_v1.txt
+  Version: 1
+  Confidence: 1.000
+  Fixed in current version at:
+    - Old Line: 4
+    - New Line: 4
+
+=== SUMMARY ===
+Total bug fixes: 1
+Total bug introductions: 1
