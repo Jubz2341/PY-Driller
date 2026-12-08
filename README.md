@@ -2,44 +2,35 @@
 A Language Independent Approach for Line Mapping and Bug Tracking 
 
 Amir Hossein Danesh
-110149211
 faculty of science
 University of Windsor 
 Windsor, Canada
 danesh@uwindsor.ca
 
 Devam Mekhia
-110103775
 faculty of science
 University of Windsor
 Windsor, Canada
 mekhia@uwindsor.ca
 
 Mohammad Al-Jarousha
-110043874
 faculty of science
 University of Windsor 
 Windsor, Canada
 aljaroum@uwindsor.ca 
 
 Oghenedore Jubilee Anikori
-110117850
 faculty of science
 University of Windsor
 Windsor, Canada
 anikori@uwindsor.ca
 
 Mayar Alkhatib
-110170024
 faculty of science
 University of Windsor 
 Windsor, Canada
 alkhati4@uwindsor.ca
 
-
-
-
- 
 
 Abstract— This report presents a language independent line mapping tool for tracking changes between versions of source code files. It detects inserted, removed, and modified lines, estimates which changes are likely bug fixes, and uses version history to infer where buggy codes were introduced. The version timeline traces reverse from each suspected bug fix. The tool produces line levels reports and summary statistics to help understand code evolution and bug history.
 Keywords— Software evolution, line mapping, bug fix detection, bug introduction, source code differencing.
