@@ -1,3 +1,32 @@
+# Source Code Evolution Analyzer (PY-Driller)
+
+A collaborative software engineering research project that helps developers understand how source files change between versions. It maps corresponding lines, highlights edits, identifies potential bug fixes and estimates where defects may have first appeared.
+
+## What it does
+
+- Maps old and new source lines, including moved, renamed, inserted, deleted and split lines.
+- Uses structured matching and similarity heuristics to analyze code evolution.
+- Flags likely bug fixes and traces potential origins through file-version history.
+- Presents line mappings in a side-by-side comparison interface.
+
+## Evaluation
+
+The team evaluated the line-mapping approach on 25 manually annotated file pairs. The project report states that 23 of 25 pairs achieved perfect precision, recall and F1 scores on that dataset. These results describe the collected test cases, not guaranteed accuracy on unseen code. Bug detection and origin estimates are heuristic.
+
+## Explore the project
+
+- [Source code](code/)
+- [Test data](code/data/)
+- [Line-mapping implementation](code/lh_diff/)
+- [Bug identification](code/bug_identifier_commented.py)
+- [Test script](code/main_test_commented.py)
+- [Results](code/results/)
+- [Full project report](code/Project%20Report.docx)
+
+This is a team research project; the detailed report below preserves the original technical discussion and attribution.
+
+---
+
 # PY-Driller
 A Language Independent Approach for Line Mapping and Bug Tracking 
 
